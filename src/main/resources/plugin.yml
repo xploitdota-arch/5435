@@ -1,0 +1,4 @@
+name: PurpleStatus
+version: 1.0
+main: ru.purple.PurpleStatusPlugin
+api-version: 1.21
