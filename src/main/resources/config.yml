@@ -1,0 +1,57 @@
+# ============================================================
+# Purple Status — конфиг
+# ============================================================
+
+discord:
+  # Токен Discord-бота. Получить:
+  #   1) https://discord.com/developers/applications → New Application
+  #   2) Bot → Reset Token → скопируй
+  #   3) Не давай его никому!
+  token: "PUT_YOUR_BOT_TOKEN_HERE"
+
+  # ID канала "новости" на твоём сервере.
+  # Включи в Discord: Настройки → Расширенные → Режим разработчика.
+  # Правый клик по каналу → "Копировать ID канала".
+  news-channel-id: "PUT_NEWS_CHANNEL_ID_HERE"
+
+  # Как часто опрашивать Discord API (секунды).
+  # Минимум 10, рекомендуется 60.
+  poll-interval-seconds: 60
+
+  # Сколько последних сообщений тянуть (1-100).
+  message-limit: 20
+
+# ============================================================
+# Хранилище аккаунтов
+# ============================================================
+# По умолчанию — json-файл в plugins/PurpleStatus/accounts.json.
+# Для серьёзных серверов рекомендуется MySQL/MariaDB.
+
+# ============================================================
+# Обязательный ресурспак
+# ============================================================
+# Скачивается плагином при старте (для подсчёта SHA-1),
+# затем раздаётся всем игрокам с required=true.
+# Если игрок отказался / не смог загрузить — кикается с сервера.
+
+resourcepack:
+  enabled: true
+  # Откуда плагин качает пак для кэша (раз в 24 часа).
+  url: "https://github.com/xploitdota-arch/1234/releases/download/sss/pack.3.zip"
+  # Какой URL отдаём клиентам. По умолчанию — раздаёт сам плагин (без redirect-проблем GitHub).
+  # Подставь сюда внешний IP/домен сервера и порт 30795.
+  serve-url: "http://185.9.145.151:30795/api/purple/pack.zip"
+
+storage:
+  # json | mysql
+  type: "mysql"
+
+  mysql:
+    host: "185.9.145.89"
+    port: 3306
+    database: "s321369_Auch"
+    user: "u321369_TWRyazUPd2"
+    password: "^Yol^9PMxfnC7d6K^aWWyqjF"
+    # Дополнительные параметры в URL (по необходимости)
+    extra: "?useSSL=false&serverTimezone=UTC&characterEncoding=utf8&useUnicode=true&autoReconnect=true&allowPublicKeyRetrieval=true"
+

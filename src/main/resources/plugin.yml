@@ -1,4 +1,42 @@
 name: PurpleStatus
-version: 1.0
+version: 1.1
 main: ru.purple.PurpleStatusPlugin
 api-version: 1.21
+
+commands:
+  friend:
+    description: Управление друзьями
+    usage: /friend <list|requests|add|accept|deny|remove> [ник]
+    aliases: [friends, fr]
+  msg:
+    description: Отправить личное сообщение другу
+    usage: /msg <ник> <текст>
+    aliases: [w, tell, pm]
+  afk:
+    description: Переключить AFK-статус вручную
+    usage: /afk
+  purplereload:
+    description: Перезагрузить плагин Purple
+    usage: /purplereload
+    permission: purple.admin
+  purplepack:
+    description: Управление ресурспаком
+    usage: /purplepack <info|reload|apply>
+    permission: purple.admin
+  am:
+    description: Авторизация в системе Amaterasu
+    usage: /am reg <пароль> <пароль>  |  /am login <пароль>
+    aliases: [amaterasu]
+  login:
+    description: Войти в аккаунт
+    usage: /login <пароль>
+    aliases: [l]
+  register:
+    description: Зарегистрировать аккаунт
+    usage: /register <пароль> <пароль>
+    aliases: [reg]
+
+permissions:
+  purple.admin:
+    description: Управление плагином Purple
+    default: op
